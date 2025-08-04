@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.28307.1622
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{159641D6-6404-4A2A-AE62-294DE0FE8301}") = "COHDSE202F_015_DW_CW2", "COHDSE202F_015_DW_CW2\COHDSE202F_015_DW_CW2.dtproj", "{FC4374B5-A34B-45DC-928A-CAEC7C8B827F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FC4374B5-A34B-45DC-928A-CAEC7C8B827F}.Development|Default.ActiveCfg = Development
+		{FC4374B5-A34B-45DC-928A-CAEC7C8B827F}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9C91A934-F930-4C7E-8D69-1F8895EDE9A9}
+	EndGlobalSection
+EndGlobal
